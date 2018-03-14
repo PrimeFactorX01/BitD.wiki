@@ -75,7 +75,7 @@ Goodsmith Refinery::
 //
 Goodsmith Displacement Home::
 //
- Houndsbeat::
+Houndsbeat::
 (Prison. Sandwiched between The Reek and the ocean)
 Bronze Spike Railyard::
                 (Headquarters to the link:Factions#railjacks[Railjacks])
