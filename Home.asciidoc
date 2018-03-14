@@ -3,6 +3,7 @@ Blades in the Dark Wiki
 NOTE: This is an attempt to mirror the source documents provided by the GM.
 In the event of a conflict, the original source document takes precedence.
 
+* link:Locations[Districts]
 * link:Factions[]
 * Player Characters
 ** link:Mockingbird[]
@@ -10,7 +11,7 @@ In the event of a conflict, the original source document takes precedence.
 ** link:Moose[]
 ** link:Mouse[]
 * link:NPC-list[Non-Player Characters]
-* link:Locations[]
 * link:logs[Session Logs]
+* link:Notable-Locations[Notable Locations]
 * link:setting[Politics and Setting]
 * link:Wiki-Style-Guide[Style Guide]
