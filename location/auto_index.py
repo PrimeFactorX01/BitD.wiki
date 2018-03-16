@@ -22,7 +22,7 @@ class Location:
         string += "\n\nlocated in link:" + self.anchor + "[" + self.district + "]"
 
         return string
-    def get_sort_key(self):
+    def get_sort_key(self) -> str:
         key = self.name.lower()
 
         if key[0:4] == "the ":
