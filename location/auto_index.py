@@ -22,6 +22,13 @@ class Location:
         string += "\n\nlocated in link:" + self.anchor + "[" + self.district + "]"
 
         return string
+    def get_sort_key(self):
+        key = self.name.lower()
+
+        if key[0:4] == "the ":
+            key = key[4:]
+
+        return key
 
 def main():
 
@@ -37,6 +44,7 @@ def print_npcs(locations):
     = Notable Locations
     :showtitle!:
     :toc: macro
+    :idprefix:
 
     toc::[]
     """)
@@ -85,7 +93,7 @@ def parse_files(filename):
 
 
 
-    list.sort(locations, key= lambda x:x.name)
+    list.sort(locations, key= lambda x:x.get_sort_key())
     return locations
 
 
