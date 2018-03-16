@@ -1,0 +1,52 @@
+= Mockingbird
+:icons: font
+:idprefix:
+:toc: macro
+
+== Overview
+
+Player:: Erik
+
+Playbook:: Slide
+
+Special Ability::
+Ghost Whisper
+
+=== Stats
+
+// icon:circle[]
+// icon:circle-thin[]
+
+* Insight
+** Hunt  +
+ icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+** Study +
+icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+** Survey +
+icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+** Tinker +
+icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+* Prowess
+** Finesse +
+icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+** Prowl +
+icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+** Skirmish +
+icon:circle[] icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+** Wreck +
+icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+* Resolve +
+** Attune  +
+icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+
+** Command +
+icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+** Consort +
+icon:circle[] icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+** Sway +
+icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
