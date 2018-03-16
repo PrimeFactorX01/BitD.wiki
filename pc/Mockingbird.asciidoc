@@ -19,34 +19,34 @@ Ghost Whisper
 
 * Insight
 ** Hunt  +
- icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 
 ** Study +
-icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 
 ** Survey +
-icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :white_circle: :white_circle: :white_circle: 
 
 ** Tinker +
-icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 
 * Prowess
 ** Finesse +
-icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :white_circle: :white_circle: :white_circle:
 ** Prowl +
-icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 
 ** Skirmish +
-icon:circle[] icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :black_circle: :white_circle: :white_circle: 
 ** Wreck +
-icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 * Resolve +
 ** Attune  +
-icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+ :white_circle: :white_circle: :white_circle: :white_circle:
 
 ** Command +
-icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :white_circle: :white_circle: :white_circle:
 ** Consort +
-icon:circle[] icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :black_circle: :white_circle: :white_circle: 
 ** Sway +
-icon:circle[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[] icon:circle-thin[]
+:black_circle: :white_circle: :white_circle: :white_circle:
