@@ -9,7 +9,7 @@ class Location:
     """ Location and Blurb """
     baseUrl = "Locations#"
 
-    def __init__(self, name, district, ):
+    def __init__(self, name: str, district: str, ):
         self.name = name
         self.district = district
         self.blurb = list()
@@ -38,7 +38,7 @@ def main():
 def get_filenames():
     return os.listdir('npc')
 
-def print_npcs(locations):
+def print_npcs(locations: list):
 
     preamble = textwrap.dedent("""\
     = Notable Locations
@@ -68,7 +68,7 @@ def print_npcs(locations):
 
 
 
-def parse_files(filename):
+def parse_files(filename: str) -> list:
 
     locations = []
     notable = False
