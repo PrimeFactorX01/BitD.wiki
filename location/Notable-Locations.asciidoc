@@ -1,6 +1,7 @@
 = Notable Locations
 :showtitle!:
 :toc: macro
+:idprefix:
 
 toc::[]
 
@@ -10,6 +11,12 @@ toc::[]
 //
 
 located in link:Locations#meadowlands[Meadowlands]
+
+== The Bayonet
+
+(Upper Sanctuary)(A drinking den with a very bad reputation. Headquarters of the link:Factions#greycoats[Greycoats].)
+
+located in link:Locations#sanctuary[Sanctuary]
 
 == Bronze Spike Railyard
 
@@ -23,11 +30,35 @@ located in link:Locations#the-reek[The Reek]
 
 located in link:Locations#the-fringe-marches[The Fringe Marches]
 
+== The Cathedral
+
+(Church of Ecstasy of the Flesh)
+
+located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
+
+== The Compass Rose
+
+(A public house often frequented by students. Headquarters of the link:Factions#mechanists[Mechanists].)
+
+located in link:Locations#velvet-bridge[Velvet Bridge]
+
 == Dell Livery Yard
 
 (No longer home to animals. Houses almost entirely Hulls. Shockingly well defended. Headquarters for link:Factions#the-whips[the Whips].)
 
 located in link:Locations#throwin[Throwin]
+
+== The Enlightened Crematorium
+
+//
+
+located in link:Locations#vyoss-institute-for-constructive-electroplasmetics[Vyoss Institute for Constructive Electroplasmetics]
+
+== The Figment Theater
+
+(Burlesque theater)
+
+located in link:Locations#velvet-bridge[Velvet Bridge]
 
 == Goddess’ Bones Chapel
 
@@ -46,6 +77,12 @@ located in link:Locations#the-reek[The Reek]
 //
 
 located in link:Locations#the-reek[The Reek]
+
+== The Gymnasium
+
+(Pit fighting with the veneer of trained athletics. It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
+
+located in link:Locations#waterside-park[Waterside Park]
 
 == Harbor Lord Eel Races
 
@@ -71,11 +108,23 @@ located in link:Locations#the-reek[The Reek]
 
 located in link:Locations#talking-trees[Talking Trees]
 
+== The Leviathan’s Heart
+
+(Yet another pub. Headquarters of the link:Factions#rats[Rats])
+
+located in link:Locations#sanctuary[Sanctuary]
+
 == Limpfoot Dog Track
 
 //
 
 located in link:Locations#waterside-park[Waterside Park]
+
+== The Lover’s Pride
+
+(Enthusiastic affirmative consent brothel)
+
+located in link:Locations#velvet-bridge[Velvet Bridge]
 
 == Open Arms Orphanage
 
@@ -95,72 +144,6 @@ located in link:Locations#meadowlands[Meadowlands]
 
 located in link:Locations#vyoss-institute-for-constructive-electroplasmetics[Vyoss Institute for Constructive Electroplasmetics]
 
-== Short Ash Street
-
-(Largely shops of luxury goods. Current headquarters of the link:Factions#scribblers[Scribblers])
-
-located in link:Locations#velvet-bridge[Velvet Bridge]
-
-== Skelkallen Farm
-
-//
-
-located in link:Locations#demontail[Demontail]
-
-== Strassut Hill Bookshop
-
-(Headquarters to the link:Factions#cyphers[Cyphers])
-
-located in link:Locations#throwin[Throwin]
-
-== The Bayonet
-
-(Upper Sanctuary)(A drinking den with a very bad reputation. Headquarters of the link:Factions#greycoats[Greycoats].)
-
-located in link:Locations#sanctuary[Sanctuary]
-
-== The Cathedral
-
-(Church of Ecstasy of the Flesh)
-
-located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
-
-== The Compass Rose
-
-(A public house often frequented by students. Headquarters of the link:Factions#mechanists[Mechanists].)
-
-located in link:Locations#velvet-bridge[Velvet Bridge]
-
-== The Enlightened Crematorium
-
-//
-
-located in link:Locations#vyoss-institute-for-constructive-electroplasmetics[Vyoss Institute for Constructive Electroplasmetics]
-
-== The Figment Theater
-
-(Burlesque theater)
-
-located in link:Locations#velvet-bridge[Velvet Bridge]
-
-== The Gymnasium
-
-(Pit fighting with the veneer of trained athletics. It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
-
-located in link:Locations#waterside-park[Waterside Park]
-
-== The Leviathan’s Heart
-
-(Yet another pub. Headquarters of the link:Factions#rats[Rats])
-
-located in link:Locations#sanctuary[Sanctuary]
-
-== The Lover’s Pride
-
-(Enthusiastic affirmative consent brothel)
-
-located in link:Locations#velvet-bridge[Velvet Bridge]
-
 == The Quarry
 
 (Lower Sanctuary)Pit fighting with bare knuckles in the mud.
@@ -173,11 +156,29 @@ located in link:Locations#sanctuary[Sanctuary]
 
 located in link:Locations#velvet-bridge[Velvet Bridge]
 
+== Short Ash Street
+
+(Largely shops of luxury goods. Current headquarters of the link:Factions#scribblers[Scribblers])
+
+located in link:Locations#velvet-bridge[Velvet Bridge]
+
+== Skelkallen Farm
+
+//
+
+located in link:Locations#demontail[Demontail]
+
 == The Slabyard
 
 (Lower Sanctuary)(A pub that only serves true Skovlanders. Headquarters of the link:Factions#grinders[Grinders])
 
 located in link:Locations#sanctuary[Sanctuary]
+
+== Strassut Hill Bookshop
+
+(Headquarters to the link:Factions#cyphers[Cyphers])
+
+located in link:Locations#throwin[Throwin]
 
 == The Undertow
 
