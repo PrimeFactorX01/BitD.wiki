@@ -14,7 +14,7 @@ located in link:Locations#meadowlands[Meadowlands]
 
 == The Bayonet
 
-(Upper Sanctuary)(A drinking den with a very bad reputation. Headquarters of the link:Factions#greycoats[Greycoats].)
+(Upper Sanctuary)(A drinking den with a very bad reputation.Headquarters of the link:Factions#greycoats[Greycoats].)
 
 located in link:Locations#sanctuary[Sanctuary]
 
@@ -38,13 +38,13 @@ located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
 
 == The Compass Rose
 
-(A public house often frequented by students. Headquarters of the link:Factions#mechanists[Mechanists].)
+(A public house often frequented by students.Headquarters of the link:Factions#mechanists[Mechanists].)
 
 located in link:Locations#velvet-bridge[Velvet Bridge]
 
 == Dell Livery Yard
 
-(No longer home to animals. Houses almost entirely Hulls. Shockingly well defended. Headquarters for link:Factions#the-whips[the Whips].)
+(No longer home to animals.Houses almost entirely Hulls.Shockingly well defended.Headquarters for link:Factions#the-whips[the Whips].)
 
 located in link:Locations#throwin[Throwin]
 
@@ -62,7 +62,7 @@ located in link:Locations#velvet-bridge[Velvet Bridge]
 
 == Goddess’ Bones Chapel
 
-(Devoted to the Goddess Moirai, the Lady of Luck. Headquarters of the link:Factions#the-godsent-of-the-ladys-ordination[Godsent of the Lady’s Ordination])
+(Devoted to the Goddess Moirai, the Lady of Luck.Headquarters of the link:Factions#the-godsent-of-the-ladys-ordination[Godsent of the Lady’s Ordination])
 
 located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
 
@@ -80,7 +80,7 @@ located in link:Locations#the-reek[The Reek]
 
 == The Gymnasium
 
-(Pit fighting with the veneer of trained athletics. It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
+(Pit fighting with the veneer of trained athletics.It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
 
 located in link:Locations#waterside-park[Waterside Park]
 
@@ -98,7 +98,7 @@ located in link:Locations#talking-trees[Talking Trees]
 
 == Houndsbeat
 
-(Prison. Sandwiched between The Reek and the ocean)
+(Prison.Sandwiched between The Reek and the ocean)
 
 located in link:Locations#the-reek[The Reek]
 
@@ -110,7 +110,7 @@ located in link:Locations#talking-trees[Talking Trees]
 
 == The Leviathan’s Heart
 
-(Yet another pub. Headquarters of the link:Factions#rats[Rats])
+(Yet another pub.Headquarters of the link:Factions#rats[Rats])
 
 located in link:Locations#sanctuary[Sanctuary]
 
@@ -140,7 +140,7 @@ located in link:Locations#meadowlands[Meadowlands]
 
 == Pyne Building
 
-(Fulmination Studies. Headquarters of the link:Factions#sparkwrights[Sparkwrights])
+(Fulmination Studies.Headquarters of the link:Factions#sparkwrights[Sparkwrights])
 
 located in link:Locations#vyoss-institute-for-constructive-electroplasmetics[Vyoss Institute for Constructive Electroplasmetics]
 
@@ -158,7 +158,7 @@ located in link:Locations#velvet-bridge[Velvet Bridge]
 
 == Short Ash Street
 
-(Largely shops of luxury goods. Current headquarters of the link:Factions#scribblers[Scribblers])
+(Largely shops of luxury goods.Current headquarters of the link:Factions#scribblers[Scribblers])
 
 located in link:Locations#velvet-bridge[Velvet Bridge]
 
@@ -170,7 +170,7 @@ located in link:Locations#demontail[Demontail]
 
 == The Slabyard
 
-(Lower Sanctuary)(A pub that only serves true Skovlanders. Headquarters of the link:Factions#grinders[Grinders])
+(Lower Sanctuary)(A pub that only serves true Skovlanders.Headquarters of the link:Factions#grinders[Grinders])
 
 located in link:Locations#sanctuary[Sanctuary]
 
@@ -182,13 +182,13 @@ located in link:Locations#throwin[Throwin]
 
 == The Undertow
 
-(Lower Sanctuary, owned by link:NPC-List#smiling-myre[Smiling Myre])A sugarhouse that is safe mostly because it’s difficult to find. Dug into the bluff at the very edge of the Harbor, entering requires wading through several feet of brackish water during the wrong tides, but the place itself is unexpectedly clean and dry. It consists of a central barroom, and several side rooms where many vices can be indulged with a range of privacy options.
+(Lower Sanctuary, owned by link:NPC-List#smiling-myre[Smiling Myre])A sugarhouse that is safe mostly because it’s difficult to find.Dug into the bluff at the very edge of the Harbor, entering requires wading through several feet of brackish water during the wrong tides, but the place itself is unexpectedly clean and dry.It consists of a central barroom, and several side rooms where many vices can be indulged with a range of privacy options.
 
 located in link:Locations#sanctuary[Sanctuary]
 
 == The Wheel of the Lady
 
-(Part gambling house, part place of worship. Headquarters of link:Factions#the-glorious-damned[the Gloriously Damned])
+(Part gambling house, part place of worship.Headquarters of link:Factions#the-glorious-damned[the Gloriously Damned])
 
 located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
 
@@ -200,6 +200,6 @@ located in link:Locations#meadowlands[Meadowlands]
 
 == The White Cathedral
 
-(A very large, and very plain house of worship. Headquarters of link:Factions#the-white-hand[The White Hand].)
+(A very large, and very plain house of worship.Headquarters of link:Factions#the-white-hand[The White Hand].)
 
 located in link:Locations#the-ivory-tower-district[The Ivory Tower District]
