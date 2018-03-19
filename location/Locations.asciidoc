@@ -43,7 +43,7 @@ Marchers are almost their own race entirely, one that prides itself on its coura
 
 === Locations
 Camp Leviathan::
-                (The largest permanent camp of the link:Factions#imperial-military[Imperial Military].)
+(The largest permanent camp of the link:Factions#imperial-military[Imperial Military].)
 
 
 == The Ivory Tower District
@@ -53,16 +53,16 @@ The Ivory Tower District is home to all the overt trappings of faith, organized 
 
 === Locations
 The Cathedral::
-                (Church of Ecstasy of the Flesh)
+(Church of Ecstasy of the Flesh)
 The Wheel of the Lady::
 (Part gambling house, part place of worship.
-Headquarters of link:Factions#the-glorious-damned[the Gloriously Damned])
+ Headquarters of link:Factions#the-glorious-damned[the Gloriously Damned])
 Goddess’ Bones Chapel::
 (Devoted to the Goddess Moirai, the Lady of Luck.
-Headquarters of the link:Factions#the-godsent-of-the-ladys-ordination[Godsent of the Lady’s Ordination])
+ Headquarters of the link:Factions#the-godsent-of-the-ladys-ordination[Godsent of the Lady’s Ordination])
 The White Cathedral::
 (A very large, and very plain house of worship.
-Headquarters of link:Factions#the-white-hand[The White Hand].)
+ Headquarters of link:Factions#the-white-hand[The White Hand].)
 
 
 == Meadowlands
@@ -94,9 +94,9 @@ Goodsmith Displacement Home::
 //
 Houndsbeat::
 (Prison.
-Sandwiched between The Reek and the ocean)
+ Sandwiched between The Reek and the ocean)
 Bronze Spike Railyard::
-                (Headquarters to the link:Factions#railjacks[Railjacks])
+(Headquarters to the link:Factions#railjacks[Railjacks])
 
 
 
@@ -116,19 +116,19 @@ A sugarhouse that is safe mostly because it’s difficult to find.
 Dug into the bluff at the very edge of the Harbor, entering requires wading through several feet of brackish water during the wrong tides, but the place itself is unexpectedly clean and dry.
 It consists of a central barroom, and several side rooms where many vices can be indulged with a range of privacy options.
 The Quarry::
-                (Lower Sanctuary)
-                Pit fighting with bare knuckles in the mud.
+(Lower Sanctuary)
+Pit fighting with bare knuckles in the mud.
 The Bayonet::
-                (Upper Sanctuary)
-                (A drinking den with a very bad reputation.
-Headquarters of the link:Factions#greycoats[Greycoats].)
+(Upper Sanctuary)
+(A drinking den with a very bad reputation.
+ Headquarters of the link:Factions#greycoats[Greycoats].)
 The Slabyard::
-                (Lower Sanctuary)
-                (A pub that only serves true Skovlanders.
-Headquarters of the link:Factions#grinders[Grinders])
+(Lower Sanctuary)
+(A pub that only serves true Skovlanders.
+ Headquarters of the link:Factions#grinders[Grinders])
 The Leviathan’s Heart::
-                (Yet another pub.
-Headquarters of the link:Factions#rats[Rats])
+(Yet another pub.
+ Headquarters of the link:Factions#rats[Rats])
 
 
 
@@ -144,7 +144,7 @@ But no intelligent person really believes that.
 Harmony Grove Crematorium::
 //
 Imperial Yard::
-                (Main link:Factions#the-city-watch[City Watch] House)
+(Main link:Factions#the-city-watch[City Watch] House)
 
 
 == Throwin
@@ -156,11 +156,11 @@ New or used clothing, mushrooms, weaponry, poisons, all can be found in differen
 === Locations
 Dell Livery Yard::
 (No longer home to animals.
-Houses almost entirely Hulls.
-Shockingly well defended.
-Headquarters for link:Factions#the-whips[the Whips].)
+ Houses almost entirely Hulls.
+ Shockingly well defended.
+ Headquarters for link:Factions#the-whips[the Whips].)
 Strassut Hill Bookshop::
-                (Headquarters to the link:Factions#cyphers[Cyphers])
+(Headquarters to the link:Factions#cyphers[Cyphers])
 
 
 == Velvet Bridge
@@ -173,17 +173,17 @@ Unless, of course, someone’s been paid more highly to look the other way when 
 
 === Locations
 The Figment Theater::
-                (Burlesque theater)
+(Burlesque theater)
 The Scarlet Cincture::
-                (An artisanal brewery and headquarters of the link:Factions#children-of-the-half-moon[Children of the Half-Moon])
+(An artisanal brewery and headquarters of the link:Factions#children-of-the-half-moon[Children of the Half-Moon])
 The Lover’s Pride::
-        (Enthusiastic affirmative consent brothel)
+(Enthusiastic affirmative consent brothel)
 The Compass Rose::
-                (A public house often frequented by students.
-Headquarters of the link:Factions#mechanists[Mechanists].)
+(A public house often frequented by students.
+ Headquarters of the link:Factions#mechanists[Mechanists].)
 Short Ash Street::
-                (Largely shops of luxury goods.
-Current headquarters of the link:Factions#scribblers[Scribblers])
+(Largely shops of luxury goods.
+ Current headquarters of the link:Factions#scribblers[Scribblers])
 
 
 == Vyoss Institute for Constructive Electroplasmetics
@@ -195,8 +195,8 @@ ICE scholars come from all walks of life, with as many scholarship students as f
 The Enlightened Crematorium::
 //
 Pyne Building::
-                (Fulmination Studies.
-Headquarters of the link:Factions#sparkwrights[Sparkwrights])
+(Fulmination Studies.
+ Headquarters of the link:Factions#sparkwrights[Sparkwrights])
 
 
 == Waterside Park
@@ -209,10 +209,10 @@ Limpfoot Dog Track::
 //
 The Gymnasium::
 (Pit fighting with the veneer of trained athletics.
-It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
+ It’s often more deadly for the fighters to compete here than the Quarry, but the payouts are much better.)
 The Tranquility Teahouse::
-                (Refined and discreet.
-Headquarters of the link:#the-mourners-guild[Mourner’s Guild])
+(Refined and discreet.
+ Headquarters of the link:#the-mourners-guild[Mourner’s Guild])
 
 
 
