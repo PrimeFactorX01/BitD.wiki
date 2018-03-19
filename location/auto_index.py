@@ -17,7 +17,7 @@ class Location:
 
     def to_asciicode(self):
         string = '\n\n== ' + self.name + "\n\n"
-        string += "".join(self.blurb)
+        string += "\n".join(self.blurb)
         # string +=  "(link:" + Character.baseUrl + self.filename + "[Read more])\n"
         string += "\n\nlocated in link:" + self.anchor + "[" + self.district + "]"
 
